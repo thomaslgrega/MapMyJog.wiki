@@ -9,7 +9,7 @@ MapMyJog, a MapMyRun clone, is a fitness app that allows joggers to create and s
 
 ### 3. Routes (4 days)
 * Logged in users can create running routes using a map
-* Users can 
+* Users can search for routes by name
 
 ### 4. Friends (2 days)
 * Logged in users can add other users as friends
