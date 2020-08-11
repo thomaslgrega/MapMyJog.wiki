@@ -29,7 +29,8 @@
 | `id`              | integer       | not null, primary key          |
 | `jogger_id`       | integer       | foreign key, not null, indexed |
 | `distance`        | float         | not null                       |
-| `runtime`         | float         | not null                       |
+| `completed`       | boolean       | not null                       |
+| `runtime`         | float         |                                |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `jogger_id` references `users`
