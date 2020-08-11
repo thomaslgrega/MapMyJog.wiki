@@ -2,7 +2,7 @@ MapMyJog, a MapMyRun clone, is a fitness app that allows joggers to create and s
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login (2 days)
+### 2. User Auth (2 days)
 * Users can sign up, log in, and log out
 * Users can use a demo login to test the site
 * Users will not be able to use certain features without logging in (create a route, comment on a route, friending other joggers)
