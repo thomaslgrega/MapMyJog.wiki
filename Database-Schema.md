@@ -10,7 +10,7 @@
 | `updated_at`      | datetime      | not null                  |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-* index on `username, unique: true`
+* index on `email, unique: true`
 
 ## `comments`
 | **column name**   | **data type** | **details**                    |
@@ -18,10 +18,13 @@
 | `id`              | integer       | not null, primary key          |
 | `author_id`       | integer       | foreign key, not null, indexed |
 | `body`            | string        | not null                       |
+| `route_id`        | integer       | foreign key, not null, indexed |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `author_id` references `users`
+* `route_id` references `jogs`
 * index on `author_id`
+* index on `route_id`
 
 ## `jogs`
 | **column name**   | **data type** | **details**                    |
