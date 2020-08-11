@@ -39,8 +39,11 @@
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
+| `user_id`         | integer       | not null, not null, indexed    |
 | `friend_id`       | integer       | foreign key, not null, indexed |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `friend_id` references `users`
+* `user_id` references `users`
 * index on `friend_id`
+* index on `user_id`
