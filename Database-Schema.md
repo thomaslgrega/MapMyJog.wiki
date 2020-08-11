@@ -43,7 +43,7 @@
 | **column name**   | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
-| `user_id`         | integer       | not null, not null, indexed    |
+| `user_id`         | integer       | foreign key, not null, indexed |
 | `friend_id`       | integer       | foreign key, not null, indexed |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
