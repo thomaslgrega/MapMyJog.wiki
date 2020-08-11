@@ -16,7 +16,7 @@ MapMyJog, a MapMyRun clone, is a fitness app that allows joggers to create and s
 * Users can look at their friends' routes
 
 ### 5. Comments (2 days)
-* Logged in users can comment on other users' routes
+* Logged in users can comment on other users' routes as well as update and delete their comments
 * Comments will be displayed for each route
 
 ### 6. Dashboard (1 day)
