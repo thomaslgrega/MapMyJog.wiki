@@ -22,7 +22,7 @@ The following routes will render components between `NavBar` and `Footer`.
     * `FriendsIndexItem`
 * `/routes/new`
   * `RoutesForm`
-* `/routes/edit`
+* `/routes/:routesId/edit`
   * `RoutesForm`
 * `/routes/:routesId`
   * `RoutesShow`
@@ -32,5 +32,5 @@ The following routes will render components between `NavBar` and `Footer`.
   * `JogsShow`
 * `/jogs/new`
   * `JogsForm`
-* `/jogs/edit`
+* `/jogs/:jogsId/edit`
   * `JogsForm`
