@@ -12,7 +12,7 @@
 * `DELETE /api/session` - log out
 
 ### `routes`
-* `GET /api/:user_id/:routes` - returns routes for a specific user
+* `GET /api/:user_id/routes` - returns routes for a specific user
 * `GET /api/routes/:id` - returns a route
 * `POST /api/routes` - creates a route
 * `PATCH /api/routes/:id` - edit a route
