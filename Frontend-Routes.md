@@ -12,14 +12,6 @@ The following routes will render components between `NavBar` and `Footer`.
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/routes/new`
-  * `RoutesForm`
-* `/routes/edit`
-  * `RoutesForm`
-* `/routes/:routesId`
-  * `RoutesShow`
-  * `CommentsIndex`
-    * `CommentsIndexItem`
 * `/dashboard`
   * `UsersShow`
   * `JogsIndex`
@@ -28,6 +20,14 @@ The following routes will render components between `NavBar` and `Footer`.
     * `RoutesIndexItem`
   * `FriendsIndex`
     * `FriendsIndexItem`
+* `/routes/new`
+  * `RoutesForm`
+* `/routes/edit`
+  * `RoutesForm`
+* `/routes/:routesId`
+  * `RoutesShow`
+  * `CommentsIndex`
+    * `CommentsIndexItem`
 * `/jogs/:jogsId`
   * `JogsShow`
 * `/jogs/new`
