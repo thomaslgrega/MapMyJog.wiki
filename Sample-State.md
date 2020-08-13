@@ -1,4 +1,3 @@
-```javascript
 {
   entities: {
     users: {
@@ -17,11 +16,13 @@
       1: {
         id: 1,
         authorId: 2,
+        routeId: 1,
         body: "Great jog!"
       },
       2: {
         id: 2,
         authorId: 1,
+        routeId: 1,
         body: "Looks like a great route!"
       }
     },
@@ -29,16 +30,30 @@
       1: {
         id: 1,
         joggerId: 1,
-        distance: 4.3,
-        completed: true,
+        routeId: 1,
         runtime: 29.5
       },
       2: {
         id: 2,
         joggerId: 2,
-        distance: 2.5,
-        completed: true,
+        routeId: 2,
         runtime: 22.2
+      }
+    },
+    routes: {
+      1: {
+        id: 1,
+        creator_id: 1,
+        name: "Lake Merced",
+        distance: 4.3,
+        description: "Jog around part of the lake"
+      },
+      2: {
+        id: 2,
+        creator_id: 2,
+        name: "Golden Gate Park",
+        distance: 2.5,
+        description: "Nice, peaceful run through a scenic park!"
       }
     },
     friends: {
@@ -60,4 +75,3 @@
   },
   session: { currentUserId: 1 }
 }
-```
