@@ -6,4 +6,4 @@ Welcome to the MapMyJog wiki!
 * [Database Schema](https://github.com/thomaslgrega/MapMyJog/wiki/Database-Schema)
 * [Sample State](https://github.com/thomaslgrega/MapMyJog/wiki/Sample-State)
 * [Backend Routes](https://github.com/thomaslgrega/MapMyJog/wiki/Backend-Routes)
-* [Frontend Routes and components](https://github.com/thomaslgrega/MapMyJog/wiki/Frontend-Routes)
+* [Frontend Routes and Components](https://github.com/thomaslgrega/MapMyJog/wiki/Frontend-Routes)
