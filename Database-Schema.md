@@ -17,12 +17,12 @@
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `author_id`       | integer       | foreign key, not null, indexed |
-| `body`            | string        | not null                       |
 | `route_id`        | integer       | foreign key, not null, indexed |
+| `body`            | string        | not null                       |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `author_id` references `users`
-* `route_id` references `jogs`
+* `route_id` references `routes`
 * index on `author_id`
 * index on `route_id`
 
@@ -31,13 +31,28 @@
 |-------------------|---------------|--------------------------------|
 | `id`              | integer       | not null, primary key          |
 | `jogger_id`       | integer       | foreign key, not null, indexed |
-| `distance`        | float         | not null                       |
-| `completed`       | boolean       | not null                       |
+| `route_id`        | integer       | foreign key, not null, indexed |
 | `runtime`         | float         |                                |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `jogger_id` references `users`
+* `route_id` references `routes`
 * index on `jogger_id`
+* index on `route_id`
+
+## `routes`
+| **column name**   | **data type** | **details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | integer       | not null, primary key          |
+| `creator_id`      | integer       | foreign key, not null, indexed |
+| `name`            | string        | not null, indexed              |
+| `distance`        | float         | not null                       |
+| `description`     | text          |                                |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
+* `creator_id` references `users`
+* index on `name`
+* index on `creator_id`
 
 ## `friends`
 | **column name**   | **data type** | **details**                    |
