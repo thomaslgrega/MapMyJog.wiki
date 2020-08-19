@@ -1,6 +1,6 @@
 Welcome to the MapMyJog wiki!
 
-[MapMyJog Live](https://github.com/thomaslgrega/MapMyJog/wiki)
+[MapMyJog Live](https://tg-mapmyjog.herokuapp.com/#/)
 
 * [MVP List](https://github.com/thomaslgrega/MapMyJog/wiki/MVP-List)
 * [Database Schema](https://github.com/thomaslgrega/MapMyJog/wiki/Database-Schema)
