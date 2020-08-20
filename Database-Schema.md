@@ -50,7 +50,7 @@
 | `name`            | string        | not null, indexed              |
 | `distance`        | float         | not null                       |
 | `description`     | text          |                                |
-| `waypoints`       | float         | not null, array,               |
+| `waypoints`       | float         | not null, not null, array      |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
 * `creator_id` references `users`
