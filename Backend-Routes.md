@@ -19,14 +19,14 @@
 * `DELETE /api/routes/:id` - remove a route
 
 ### `jogs`
-* `GET /api/:user_id/jogs` - returns jogs for a specific user
+* `GET /api/users/:user_id/jogs` - returns jogs for a specific user
 * `GET /api/jogs/:id` - returns a jog
 * `POST /api/jogs` - creates a jog
 * `PATCH /api/jogs/:id` - edit a route
 * `DELETE /api/jogs/:id` - remove a route
 
 ### `friends`
-* `GET /api/:user_id/friends` - returns friends for a specific user
+* `GET /api/users/:user_id/friends` - returns friends for a specific user
 * `POST /api/friends` - create a "friend" relation between two users
 * `DELETE /api/friends/:id` - remove a "friend" relation between two users
 
